@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Resmi Desa Pangi-Pangi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #4CAF50; /* Hijau untuk nuansa alam desa */
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        nav {
+            background-color: #333;
+            overflow: hidden;
+        }
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        section {
+            margin: 20px 0;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        #hero {
+            background: url('https://via.placeholder.com/1200x400?text=Panorama+Desa+Pangi-Pangi') no-repeat center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            margin-bottom: 20px;
+        }
+        #hero h2 {
+            font-size: 3em;
+            margin: 0;
+        }
+        .berita ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .berita li {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        .galeri {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .galeri img {
+            width: 250px;
+            height: 200px;
+            margin: 10px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        @media (max-width: 768px) {
+            nav a { float: none; width: 100%; }
+            .galeri { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Desa Pangi-Pangi</h1>
+        <p>Kecamatan Poli-Polia, Kabupaten Kolaka Timur, Sulawesi Tenggara</p>
+    </header>
+
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Profil</a>
+        <a href="#berita">Berita</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+
+    <main>
+        <section id="beranda">
+            <div id="hero">
+                <h2>Selamat Datang di Website Resmi Desa Pangi-Pangi</h2>
+                <p>Desa kami kaya akan potensi alam, pertanian, dan budaya lokal. Temukan info pelayanan masyarakat dan kegiatan terkini.</p>
+            </div>
+            <p>Desa Pangi-Pangi terletak di wilayah yang subur di Kabupaten Kolaka Timur. Kami berkomitmen untuk pembangunan berkelanjutan dan kesejahteraan warga. Kunjungi halaman kami untuk detail lebih lanjut.</p>
+            <!-- Ganti gambar hero dengan foto asli: Upload ke imgur.com dan ganti URL di style #hero -->
+        </section>
+
+        <section id="profil">
+            <h2>Profil Desa</h2>
+            <p>Desa Pangi-Pangi adalah desa administratif di Kecamatan Poli-Polia, Kabupaten Kolaka Timur, Provinsi Sulawesi Tenggara. Didirikan sejak [tahun pendirian, edit sini], dengan luas wilayah sekitar [luas Ha, edit sini] dan penduduk [jumlah jiwa, edit sini]. Potensi unggulan: Pertanian padi, perkebunan kelapa, dan wisata alam pegunungan.</p>
+            <p>Struktur pemerintahan: Kepala Desa [nama], Sekdes [nama], dan BPD. Kami menyediakan layanan seperti pengurusan surat keterangan, bantuan sosial, dan program kesehatan.</p>
+            <!-- Tambah foto: <img src="URL_foto_desa.jpg" alt="Peta Desa" style="width:100%;"> -->
+        </section>
+
+        <section id="berita" class="berita">
+            <h2>Berita Terbaru</h2>
+            <ul>
+                <li><strong>15 Oktober 2023:</strong> Pembangunan jembatan desa selesai, meningkatkan akses warga ke pusat kecamatan.</li>
+                <li><strong>10 September 2023:</strong> Sosialisasi program vaksinasi gratis untuk anak-anak desa.</li>
+                <li><strong>5 Agustus 2023:</strong> Panen raya padi di ladang timur, hasil melimpah berkat irigasi baru.</li>
+                <!-- Edit atau tambah berita di sini -->
+            </ul>
+            <p>Untuk update berita lebih lanjut, hubungi kantor desa.</p>
+        </section>
+
+        <section id="galeri">
+            <h2>Galeri Kegiatan</h2>
+            <p>Foto-foto kegiatan masyarakat Desa Pangi-Pangi.</p>
+            <div class="galeri">
+                <img src="https://via.placeholder.com/250x200?text=Gotong+Royong" alt="Gotong Royong">
+                <img src="https://via.placeholder.com/250x200?text=Panen+Padi" alt="Panen Padi">
+                <img src="https://via.placeholder.com/250x200?text=Festival+Budaya" alt="Festival Budaya">
+                <!-- Ganti dengan foto asli: Upload ke imgur.com atau Google Drive (share public) dan ganti URL -->
+            </div>
+        </section>
+
+        <section id="kontak">
+            <h2>Kontak Kami</h2>
+            <p>Kantor Desa Pangi-Pangi<br>
+            Alamat: [Alamat lengkap, edit sini], Kec. Poli-Polia, Kab. Kolaka Timur<br>
+            Telepon: [Nomor HP, edit sini]<br>
+            Email: [email@desapangipangi.id, edit sini]<br>
+            WhatsApp: [Nomor WA, edit sini]</p>
+            <p>Lokasi di Google Maps: <a href="https://maps.google.com/?q=Desa+Pangi-Pangi,+Poli-Polia,+Kolaka+Timur" target="_blank">Lihat Peta</a></p>
+            <form action="https://formspree.io/f/[buat akun gratis di formspree.io untuk handle form]" method="POST"> <!-- Ganti dengan email Anda -->
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" name="nama" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="pesan">Pesan:</label>
+                <textarea id="pesan" name="pesan" rows="5" required></textarea>
+                
+                <button type="submit">Kirim Pesan</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Website Resmi Desa Pangi-Pangi. Hak Cipta Dilindungi. Dibuat dengan ❤️ untuk masyarakat.</p>
+    </footer>
+
+    <script>
+        // Smooth scroll untuk navigasi
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
